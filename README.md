@@ -28,3 +28,7 @@ npx serve .
 ## Related
 
 - `portfolio` — The newer TypeScript/Next.js version of this portfolio
+
+## Credits
+
+Theme by Milan Savov. The layout and theme CSS come from that original work; the content, projects and copy in this repository are Darshan Regmi's.
