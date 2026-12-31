@@ -1,0 +1,6 @@
+# publish only the site itself
+*
+!index.html
+!assets/
+!assets/**
+**/.DS_Store
